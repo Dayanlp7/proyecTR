@@ -1,0 +1,250 @@
+body{
+    margin: 0;
+}
+
+.contenedor{
+    min-height: 100vh;
+    margin: 0;
+    background-image: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url('../imag/dia-del-trabajador-1166568.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "title title"
+        "menu menu"
+        "cont cont"
+        "footer footer";
+}
+
+.title{
+    background-color: grey;
+    grid-area: title;
+}
+
+.menu{
+    grid-area: menu;
+    margin: 0;
+    padding: 0;
+}
+
+.cont{
+    background-color: rgba(0, 0, 0, 0.689);
+    grid-area: cont;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.footer{
+    background-color: grey;
+    grid-area: footer;
+}
+
+h1{
+    color: white;
+    font-family: cursive;
+    font-size: 50px;
+    text-align: center;
+    margin: 15px;
+}
+
+.navbar{
+    margin: 0 !important;
+}
+
+.navbar-nav .nav-item{
+    margin-right: 30px;
+    margin-left: 30px;
+}
+
+h4{
+    font-family: cursive;
+    margin: 0;
+}
+
+h5{
+    color: rgb(186, 235, 186);
+    font-family: cursive;
+    font-size: 25px;
+    margin: 10px;
+    text-align: left;
+}
+
+h3{
+    color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin: 0;
+}
+
+img{
+    display: block;
+    width: 50%;
+    height: auto;
+    margin: 0;
+    border-radius: 10px;
+    padding: 0;
+}
+
+.apagado{
+    opacity: 0.5 !important;
+    transition: 0.3s;
+}
+
+.apagado:hover{
+    opacity: 1 !important;
+}
+.accordion,
+.table,
+.list-group,
+.card,
+.form-control,
+.form-select,
+.btn,
+.carousel {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    border: none;
+}
+
+.card h5,
+.card p{
+    color: black;
+}
+
+.table{
+    background-color: white;
+}
+
+.list-group-item{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+form{
+    width: 100%;
+    max-width: 900px;
+}
+
+label{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-enviar{
+    background-color: grey;
+    color: white;
+    border: none;
+}
+
+.btn-enviar:hover{
+    background-color: rgb(90, 90, 90);
+}
+.accordion-button{
+    background-color: #ffe8cc;
+    color: #2d2d2d;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.accordion-button:not(.collapsed){
+    background-color: #f4a261;
+    color: white;
+    box-shadow: none;
+}
+
+.accordion-button:hover{
+    background-color: #c7f9cc;
+    color: black;
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+    border-color: #f4a261;
+}
+.list-group-item{
+    transition: 0.3s;
+    background-color: white;
+    color: black;
+}
+
+.list-group-item:hover{
+    background-color: #c7f9cc;
+    color: black;
+}
+
+.list-group-item.active{
+    background-color: #f4a261;
+    border-color: #f4a261;
+    color: white;
+}
+.btn-enviar{
+    background-color: #f4a261;
+    color: white;
+    border: none;
+}
+
+.btn-enviar:hover{
+    background-color: #90ee90;
+    color: black;
+}
+.table{
+    background-color: white;
+    color: black;
+}
+
+.table thead{
+    background-color: #f4a261;
+    color: white;
+}
+
+.table thead th{
+    background-color: #f4a261 !important;
+    color: white !important;
+    border-color: #e08b3e;
+}
+
+.table tbody tr:nth-child(even){
+    background-color: #fff3e0;
+}
+
+.table tbody tr:nth-child(odd){
+    background-color: #e8f9e9;
+}
+
+.table tbody tr:hover{
+    background-color: #c7f9cc;
+    color: black;
+}
+.card{
+    background-color: #f4a261;
+    color: white;
+    border: none;
+}
+
+.card h5,
+.card p{
+    color: white;
+}
+
+.card:hover{
+    background-color: #e76f51;
+    transition: 0.3s;
+}
